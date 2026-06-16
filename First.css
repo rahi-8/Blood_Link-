@@ -1,0 +1,354 @@
+/* ---------- Global Reset ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f8f8f8;
+    color: #333;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(90deg, rgb(177, 4, 4), rgb(63, 0, 0));
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+}
+
+.navbar .left a {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.navbar .right a {
+    margin-left: 30px;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+.navbar .right a:hover {
+    color: #25d35f;
+    transform: scale(1.1);
+}
+
+.login-btn {
+    padding: 8px 16px;
+    border: 1px solid #fff;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: white;
+    color: rgb(177, 4, 4);
+}
+
+/* ---------- Hero Section ---------- */
+.design {
+    height: 80vh;
+    margin-top: 80px;
+    background: url("bk-2.png") center/cover no-repeat ;
+    background-position: top;
+    background-color: #f9f9f9;
+    color: #111;
+    padding: 120px 80px;
+}
+
+/* .design {
+    height: 80vh;  বা 70vh 
+    background-position: center top;
+    background-size: cover;
+} */
+
+
+.design h1 {
+    font-size: 60px;
+    max-width: 800px;
+    margin-bottom: 25px;
+    line-height: 1.2;
+}
+
+.design p {
+    font-size: 20px;
+    max-width: 700px;
+    color: #3d3d3d;
+    line-height: 1.6;
+}
+
+/* ---------- Info Section ---------- */
+.design2 {
+    padding: 80px 100px;
+    background: radial-gradient(rgb(255,255,255), rgb(245, 242, 242));
+    color: #111;
+}
+
+.design2 h1 {
+    color: rgb(180, 5, 5);
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.design2 p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.design2 ul {
+    list-style-type: disc;
+    margin-left: 40px;
+}
+
+.design2 li {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* ---------- About Section ---------- */
+.about-section {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.about-section h1 {
+    font-size: 60px;
+    margin-bottom: 50px;
+}
+
+.java-des-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.java-des {
+    background: #9f9f99;
+    width: 350px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgb(83, 2, 2);
+    transition: all 0.3s ease;
+}
+
+.java-des:hover {
+    transform: translateY(-8px);
+    background: #fd5c5c;
+}
+
+.java-des h2 {
+    font-size: 24px;
+    color: #8a0a0a;
+    margin-bottom: 10px;
+}
+
+.java-des p {
+    font-size: 16px;
+    color: #000000;
+}
+.java-des p:hover {
+    font-size: 16px;
+    color: #fcf0f0;
+}
+
+.mission {
+    margin-top: 60px;
+    text-align: left;
+    max-width: 1000px;
+    margin-inline: auto;
+}
+
+.mission h2 {
+    font-size: 36px;
+    color: rgb(132, 15, 15);
+    margin-bottom: 10px;
+}
+
+.mission p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* ---------- Contact Section ---------- */
+.contact-section {
+    background-color: rgb(224, 224, 238);
+    padding: 80px 20px;
+}
+
+.contact-section h1 {
+    font-size: 60px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+form {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+label {
+    font-size: 18px;
+    display: block;
+    text-align: left;
+    margin-bottom: 6px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    display: block;
+    margin: 0 auto;
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+    background: black;
+    color: #f44;
+    padding: 12px 30px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #222;
+    color: #fff;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  background: #101820;
+  color: #ccc;
+  padding: 60px 0 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 50px;
+}
+
+.footer h3 {
+  color: #fff;
+  font-size: 21px;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.footer h3::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 40px;
+  height: 2px;
+  background: #dc3b3b;
+}
+
+.footer-about p {
+  line-height: 27px; 
+  font-size: 15px;
+}
+
+.footer-contact p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+.footer-social a {
+  display: inline-block;
+  margin-right: 12px;
+  color: #ccc;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  color: #bf0000;
+  transform: scale(1.1);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 25px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 14px;
+  color: #aaa;
+}
+
+
+
+/* ---------- Responsive ---------- */
+@media (max-width: 992px) {
+    .navbar {
+        flex-direction: column;
+        padding: 10px 25px;
+    }
+    .design {
+        padding: 100px 40px;
+    }
+    .design2 {
+        padding: 80px 30px; 
+    }
+    .about-section {
+        padding: 30px 10px;
+    }
+    .java-des {
+        width: 80%;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar .right {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .design {
+        padding: 80px 20px;
+        text-align: left;
+    }
+    .design h1 {
+        font-size: 36px;
+    }
+    .design p {
+        font-size: 16px;
+    }
+    .design2 {
+        padding: 60px 20px; 
+    }
+    .contact-section h1, .about-section h1 {
+        font-size: 42px;
+    }
+    form {
+        padding: 25px;
+    }
+}
